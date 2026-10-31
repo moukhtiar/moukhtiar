@@ -1,91 +1,58 @@
-# Muktar Mohamed
+<p align="center">
+  <a href="https://github.com/moukhtiar">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Muktar%20Mohamed" alt="Hello! I&#39;m Muktar Mohamed" />
+  </a>
+</p>
 
-Azure Cloud & Security Engineer based in the UAE with experience across cloud infrastructure, networking, identity, and security operations.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=Azure%20Cloud%20Engineer;Azure%20Cloud%20%26%20Security%20Engineer%20based%20in%20the%20UAE%20with%20experience%20across%20cloud%20infrastructure%2C%20networking%2C%20identity%2C%20and%20security%20operations." alt="Typing headlines" />
+</p>
 
-Focused on building secure and production-style Azure environments using Infrastructure as Code, cloud security best practices, and Microsoft security solutions.
+### 🚀 About Me
 
-![Cloud](https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4)
-![Security](https://img.shields.io/badge/Security-Defender%20XDR-008272)
-![SIEM](https://img.shields.io/badge/SIEM-Microsoft%20Sentinel-0F766E)
-![IaC](https://img.shields.io/badge/IaC-Terraform-7B42BC)
-![IaC](https://img.shields.io/badge/IaC-Bicep-1E5BD7)
-![Identity](https://img.shields.io/badge/Identity-Microsoft%20Entra%20ID-5E5ADB)
-![Query](https://img.shields.io/badge/Query-KQL-2563EB)
+Azure Cloud Engineer based in the UAE with experience across cloud infrastructure, networking, identity, and security operations.
 
----
+🔭 &nbsp;I'm currently working on **Building Azure landing Zone, Infrastructure &amp; Networking, Cloud Security &amp; Monitoring, Microsoft Defender &amp; Sentinel, Infrastructure as Code (Terraform), Hybrid Identity &amp; Access Security, High Availability &amp; Secure Architecture, Monitoring, Troubleshooting &amp; Incident Response.**  
+🌱 &nbsp;I'm currently learning **Building Enterprise-Ready Azure Infrastructure with Security, Scalability, and Reliability with IaC &amp; DevOps**
 
-## Areas of Focus
+### 🛠️ Tech Stack
 
-- Azure Infrastructure & Networking
-- Cloud Security & Monitoring
-- Microsoft Defender & Sentinel
-- Identity & Access Management
-- Infrastructure as Code (Terraform & Bicep)
-- Hybrid Identity & Access Security
-- High Availability & Secure Architecture
-- Monitoring, Troubleshooting & Incident Response
+<p align="left">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
 
----
+### 🔗 Connect With Me
 
-## Certifications
+<p align="left">
+  <a href="https://www.linkedin.com/in/muktar-mo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-- Microsoft Certified: Azure Solutions Architect Expert (AZ-305)
-- Microsoft Certified: Azure Administrator Associate (AZ-104)
-- Microsoft Certified: Azure Security Engineer Associate (AZ-500)
-- Microsoft Certified: Security Operations Analyst Associate (SC-200)
-- Microsoft Certified: Identity and Access Administrator Associate (SC-300)
-- Cisco Certified: Enterprise Core
-- Huawei Certified: ICT Professional
+### 📊 GitHub Stats
 
----
+<p align="center">
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=moukhtiar&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=moukhtiar&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+</p>
 
-## Featured Projects
+### 📈 Contribution Graph
 
-### Azure Secure Environment
-Secure Azure infrastructure project focused on:
-- Network segmentation
-- Azure Bastion access
-- NSG hardening
-- Microsoft Defender for Cloud
-- Infrastructure as Code with Bicep
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=moukhtiar&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+</p>
 
-### Microsoft Entra ID Identity Hardening
-Identity security project covering:
-- Conditional Access
-- MFA enforcement
-- Privileged Identity Management (PIM)
-- Risky sign-ins
-- Sign-in and audit monitoring
+### 💭 Dev Quote
 
-### Microsoft Entra Hybrid Identity
-Hybrid identity environment integrating:
-- Active Directory Domain Services (AD DS)
-- Microsoft Entra Connect Sync
-- OU filtering
-- Identity synchronization
-- Hybrid identity validation
-
-### Azure Load Balancer High Availability Environment
-Production-style Azure networking project using:
-- Azure Load Balancer
-- Private backend virtual machines
-- Health probes
-- NGINX
-- Terraform deployment
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+</p>
 
 ---
-
-## Currently Exploring
-
-- Azure Landing Zones
-- Advanced Terraform
-- Azure Monitoring & Observability
-- Serverless & Event-Driven Architectures
-- Production-ready cloud security practices
-
----
-
-## Connect
-
-📫 Email: `muktarsys@gmail.com`  
-🔗 LinkedIn: `linkedin.com/in/mukhtar-mo`
+<p align="center"><i>⭐️ From <a href="https://github.com/moukhtiar">moukhtiar</a></i></p>
