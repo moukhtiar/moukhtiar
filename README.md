@@ -1,6 +1,6 @@
 # Muktar Mohamed
 
-**Cloud & DevOps Engineer, based in the UAE**
+**Cloud & DevOps Engineer**
 
 I build Azure infrastructure with code and ship it through CI/CD pipelines, with security, networking and identity designed in from the start.
 
@@ -14,6 +14,8 @@ A web app with public access disabled, published only through Application Gatewa
 **[Remote State and a Plan on Every Pull Request](https://github.com/moukhtiar/devops-102-remote-state)**
 A practice project using OpenTofu, GitHub and Azure Pipelines. State is kept in Azure Storage with Entra ID authentication, and the pipeline signs in with workload identity federation, so there's no client secret. Each pull request to `main` gets a format check, validate and plan before it can merge. It plans only and doesn't apply.
 
+<img src="https://raw.githubusercontent.com/moukhtiar/devops-102-remote-state/main/evidence/102-pr-plan-diff.png" alt="OpenTofu plan running in Azure Pipelines for a pull request" width="600">
+
 ## What I work with
 
 - **Infrastructure as code:** Terraform, OpenTofu, Bicep
@@ -25,8 +27,6 @@ A practice project using OpenTofu, GitHub and Azure Pipelines. State is kept in 
 ## Certifications
 
 - AZ-305, AZ-104, AZ-500, SC-200, SC-300
-- Fortinet NSE 4 (FortiOS 7.6)
-- CISSP (in progress)
 
 ## Contact
 
