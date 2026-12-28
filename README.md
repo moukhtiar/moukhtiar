@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:2ea043&height=190&section=header&text=Muktar%20Mohamed&fontColor=ffffff&fontSize=46&fontAlignY=35&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20UAE&descSize=20&descAlignY=58" alt="Muktar Mohamed, Cloud &amp; DevOps Engineer, UAE" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:2ea043&height=190&section=header&text=Muktar%20Mohamed&fontColor=ffffff&fontSize=46&fontAlignY=35&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20UAE&descSize=20&descAlignY=58" alt="Muktar Mohamed, Cloud &amp; DevOps Engineer" width="100%">
 </p>
 
 <p align="center">
