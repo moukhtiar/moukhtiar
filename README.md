@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Muktar Mohamed, Cloud &amp; DevOps Engineer, UAE" width="100%">
+  <img src="./banner.svg" alt="Muktar Mohamed, Cloud &amp; DevOps Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -62,6 +62,4 @@ A practice project. State is kept in Azure Storage with Entra ID authentication,
   <img src="https://img.shields.io/badge/AZ--500-0078D4?style=flat-square" alt="AZ-500">
   <img src="https://img.shields.io/badge/SC--200-5C2D91?style=flat-square" alt="SC-200">
   <img src="https://img.shields.io/badge/SC--300-5C2D91?style=flat-square" alt="SC-300">
-  <img src="https://img.shields.io/badge/Fortinet_NSE_4-EE3124?style=flat-square&logo=fortinet&logoColor=white" alt="Fortinet NSE 4">
-  <img src="https://img.shields.io/badge/CISSP-in_progress-2ea043?style=flat-square" alt="CISSP in progress">
 </p>
