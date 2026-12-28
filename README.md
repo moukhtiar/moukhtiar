@@ -62,4 +62,5 @@ A practice project. State is kept in Azure Storage with Entra ID authentication,
   <img src="https://img.shields.io/badge/AZ--500-0078D4?style=flat-square" alt="AZ-500">
   <img src="https://img.shields.io/badge/SC--200-5C2D91?style=flat-square" alt="SC-200">
   <img src="https://img.shields.io/badge/SC--300-5C2D91?style=flat-square" alt="SC-300">
+  <img src="https://img.shields.io/badge/SC--500-5C2D91?style=flat-square" alt="SC-500">
 </p>
